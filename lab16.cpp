@@ -9,6 +9,10 @@ private:
 public:
     Color() : red(0), green(0), blue(0) {} 
 
+    Color(int r, int g, int b) : red(r), green(g), blue(b) {}
+
+    Color(int r) : red(r), green(0), blue(0) {}
+
     void setRed(int r) { red = r; }
     void setGreen(int g) { green = g; }
     void setBlue(int b) { blue = b; }
@@ -30,16 +34,16 @@ int main() {
     Color black;
     black.print();
 
-    Color red;
-    red.setRed(255);
-    red.setGreen(0);
-    red.setBlue(0);
-    red.print();
+    Color pureRed(255);
+    pureRed.print();
 
-    Color gray;
-    gray.setRed(128);
-    gray.setGreen(128);
-    gray.setBlue(128);
+    Color pureBlue(0, 0, 255);
+    pureBlue.print();
+
+    Color orange(255, 165, 0); 
+    orange.print();
+
+    Color gray(128, 128, 128);
     gray.print();
 
     return 0;
